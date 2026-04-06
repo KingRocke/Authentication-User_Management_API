@@ -1,7 +1,11 @@
 package com.example.auth_api.dto.response;
 
 import lombok.Data;
+import lombok.NoArgsConstructor;
+
 import java.util.List;
+@Data
+@NoArgsConstructor // Jackson needs this to serialize the object to JSON
 
 public class AuthResponse {
     private String token;

@@ -43,7 +43,7 @@ public class User {
 
     // Allows admins to disable accounts without deleting them
     @Column(nullable = false)
-    private Boolean enabled = true;
+    private boolean enabled = true;
 
     @Column(name = "created_at", updatable = false)
     private LocalDateTime createdAt;
